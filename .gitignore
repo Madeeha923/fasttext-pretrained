@@ -1,0 +1,10 @@
+venv311/
+*.csv
+*.vec
+*.zip
+.ipynb_checkpoints/
+*.ipynb_save
+__pycache__/
+mlruns/
+mlflow.log
+conda.yaml
